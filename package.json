@@ -9,7 +9,7 @@
     "@actions/core": "^1.11.1",
     "@actions/exec": "^1.1.1",
     "@actions/github": "^6.0.1",
-    "@types/adm-zip": "^0.5.8",
+    "@types/adm-zip": "^0.6.0",
     "@types/minimist": "^1.2.5",
     "adm-zip": "^0.6.1",
     "lcov-utils": "^0.5.8",
@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@vercel/ncc": "^0.45.0",
     "jest": "^30.5.2",
     "ts-jest": "^29.4.15",
